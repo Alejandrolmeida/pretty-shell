@@ -1,0 +1,34 @@
+# OS specific files
+.DS_Store
+Thumbs.db
+*.Zone.Identifier
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.backup
+*.bak
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# User-specific configuration
+.env
+.env.local
+
+# Conda environments (if testing locally)
+miniconda3/
+.conda/
+
+# PowerShell compiled modules
+*.dll
+*.pdb
